@@ -1,0 +1,26 @@
+# Ignore Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore environment files
+.env
+.venv
+env/
+venv/
+
+# Ignore test files
+test_*.py
+*_test.py
+
+# Ignore IDE files
+.vscode/
+*.code-workspace
+
+# Ignore log files
+*.log
+
+# Ignore build artifacts
+build/
+dist/
+*.egg-info/
